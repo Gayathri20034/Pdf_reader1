@@ -1,4 +1,4 @@
-# MultiPDF Chat App
+# Doc Reader Software
 
 
 ## Introduction
